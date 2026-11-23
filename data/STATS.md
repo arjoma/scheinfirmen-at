@@ -2,7 +2,7 @@
 
 | Stand | Gesamt | Erster Eintrag |
 |-------|-------:|----------------|
-| 2026-11-21T10:42:03 | 1718 | 2016-04-01 |
+| 2026-11-23T11:41:03 | 1722 | 2016-04-01 |
 
 ## Verlauf
 
@@ -16,8 +16,8 @@ config:
 xychart-beta
     title "Scheinfirmen: Gesamtanzahl"
     x-axis "Jahr" 2016 --> 2026
-    y-axis "Anzahl" 0 --> 1768
-    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 350, 360, 370, 383, 387, 399, 409, 424, 433, 438, 442, 451, 452, 460, 476, 484, 492, 495, 497, 507, 521, 537, 553, 569, 578, 597, 625, 633, 647, 664, 677, 687, 709, 727, 748, 766, 775, 800, 833, 861, 917, 977, 1000, 1031, 1053, 1093, 1134, 1169, 1192, 1216, 1236, 1264, 1336, 1392, 1450, 1482, 1520, 1586, 1652, 1692, 1718]
+    y-axis "Anzahl" 0 --> 1772
+    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 350, 360, 370, 383, 387, 399, 409, 424, 433, 438, 442, 451, 452, 460, 476, 484, 492, 495, 497, 507, 521, 537, 553, 569, 578, 597, 625, 633, 647, 664, 677, 687, 709, 727, 748, 766, 775, 800, 833, 861, 917, 977, 1000, 1031, 1053, 1093, 1134, 1169, 1192, 1216, 1236, 1264, 1336, 1392, 1450, 1482, 1520, 1586, 1652, 1692, 1722]
 ```
 
 ## Neueste Scheinfirmen (letzte 30 Tage)
@@ -30,7 +30,10 @@ xychart-beta
 | BAKRO Bertalan | ATU82731947 | 1160 Wien, Hasnerstraße 82/6 |
 | Bauer Consulting GmbH | ATU65643716 | 8731 Gaal, Puchschachen 50 |
 | Blue Gebäudeservice KG | ATU82695512 | 6020 Innsbruck, Fürstenweg 56 |
+| Boto Bau GmbH | ATU83052045 | 1210 Wien, Hofherr-Schrantz-Gasse 2 |
+| CSER Tamas Bela |  | 7503 Großpetersdorf, Raiffeisenplatz 1 |
 | DDS TOP KG | ATU80312109 | 1200 Wien, Klosterneuburger Straße 8 |
+| DUMITRESCU Stefan-Andrei | ATU80772424 | 1100 Wien, Siccardsburggasse 76-78 |
 | Elektro ELLA GmbH | ATU78200313 | 1140 Wien, Ameisgasse 36 |
 | FourSense GmbH | ATU67925025 | 1010 Wien, Sterngasse 3 |
 | GOSHEVA Vaska | ATU81379526 | 1160 Wien, Gablenzgasse 34 |
@@ -46,6 +49,7 @@ xychart-beta
 | MEIR Consulting & Immobilien GmbH | ATU61762569 | 1020 Wien, Taborstraße 75A |
 | MORAVEC Bau GmbH | ATU74596546 | 1230 Wien, Slamastraße 43/3A |
 | MYT GmbH | ATU82959657 | 1210 Wien, Hofherr-Schrantz-Gasse 2 |
+| N.E. Pro Bau & Clean GmbH | ATU66788522 | 1210 Wien, Prager Straße 52 |
 | NEMETH Levente Gabor | ATU82789939 | 1100 Wien, Rieplstraße 8 |
 | PAMIDALA Venkata Sai Teja | ATU82680537 | 1100 Wien, Jagdgasse 36 |
 | PETROVS Vitalijs | ATU83199548 | 1100 Wien, Fernkorngasse 36 |
