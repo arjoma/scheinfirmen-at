@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-11-23" zeit="11:41:03" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1722">
+<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-11-24" zeit="13:23:29" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1725">
   <scheinfirma anschrift="1100 Wien, Quellenstraße 145" veroeffentlicht="2023-12-14" rechtskraeftig="2023-12-12" fbnr="597821z" uid="ATU79209223">A &amp; HK Bau und Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Rembrandtstraße 15" veroeffentlicht="2025-01-21" rechtskraeftig="2025-01-11" seit="2024-06-06" fbnr="575302h" uid="ATU78016816" kennziffer="R133R5574">A &amp; U Teambau GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Siegfriedgasse 23, Tor 1" veroeffentlicht="2018-12-04" rechtskraeftig="2018-11-22" fbnr="476240d" uid="ATU72572156">AAS Installationen GmbH</scheinfirma>
@@ -443,6 +443,7 @@
   <scheinfirma anschrift="1060 Wien, Mollardgasse 44" veroeffentlicht="2023-06-29" rechtskraeftig="2023-06-14" geburtsdatum="1989-04-15" uid="ATU71935418">DYWALA Vijaya Kumar</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Hofherrgasse 5-13" veroeffentlicht="2025-07-07" rechtskraeftig="2025-07-02" seit="2024-12-02" geburtsdatum="1964-01-03" kennziffer="R150M831B">DZHIGAL Bistra</scheinfirma>
   <scheinfirma anschrift="1170 Wien, Lorenz-Bayer-Platz 18" veroeffentlicht="2024-12-17" rechtskraeftig="2024-11-28" seit="2024-05-30" fbnr="629342d" uid="ATU80727803" kennziffer="R149T6646">EALENUX Handels GmbH</scheinfirma>
+  <scheinfirma anschrift="1120 Wien, Pohlgasse 23/Lager" veroeffentlicht="2026-11-24" rechtskraeftig="2026-11-16" seit="2025-06-14" fbnr="469066d" uid="ATU72282647" kennziffer="R106R390Z">EAM BUILDING GmbH &amp; Co. KG</scheinfirma>
   <scheinfirma anschrift="1030 Wien, Marianne-Hainisch-Gasse 18" veroeffentlicht="2025-03-07" rechtskraeftig="2025-01-31" seit="2023-05-20" fbnr="599978x" uid="ATU79436004" kennziffer="R139E289O">E.A.O Royal KG</scheinfirma>
   <scheinfirma anschrift="1180 Wien, Schulgasse 59" veroeffentlicht="2019-06-14" rechtskraeftig="2019-05-23" fbnr="429379s" uid="ATU69480689">Easy Work Personalleasing &amp; Construction GmbH</scheinfirma>
   <scheinfirma anschrift="1230 Wien, Levasseurgasse 3/Top 3" veroeffentlicht="2025-10-30" rechtskraeftig="2025-10-23" seit="2025-04-05" fbnr="423901i" uid="ATU69029605" kennziffer="R092B689C">EAURA Projekt GmbH</scheinfirma>
@@ -1029,6 +1030,7 @@
   <scheinfirma anschrift="1100 Wien, Oberlaaer Straße 125 b/5" veroeffentlicht="2018-11-09" rechtskraeftig="2018-11-02" fbnr="480381v" uid="ATU72971616">Miladin Stojanovic Bau GmbH</scheinfirma>
   <scheinfirma anschrift="2353 Guntramsdorf, Industriestraße 41" veroeffentlicht="2026-04-15" rechtskraeftig="2026-04-15" seit="2024-07-01" fbnr="250919z" uid="ATU58111019" kennziffer="R021L220Q">Miletic Bau &amp; Isolierungen GmbH</scheinfirma>
   <scheinfirma anschrift="1160 Wien, Hasnerstraße 82" veroeffentlicht="2023-08-07" rechtskraeftig="2023-07-07" geburtsdatum="1984-06-04">MINARIK Pavol</scheinfirma>
+  <scheinfirma anschrift="1120 Wien, Pohlgasse 23" veroeffentlicht="2026-11-24" rechtskraeftig="2026-11-16" seit="2026-01-29" fbnr="651707v" uid="ATU82356638" kennziffer="R156A049I">MINOX Sanierung GmbH</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Sickingengasse 13" veroeffentlicht="2026-06-08" rechtskraeftig="2026-06-03" seit="2019-09-04" fbnr="527307b" uid="ATU74819235" kennziffer="R120K017F">Mirkovic Reinigung e.U.</scheinfirma>
   <scheinfirma anschrift="1200 Wien, Allerheiligenplatz 3" veroeffentlicht="2026-03-13" rechtskraeftig="2026-03-10" seit="2024-12-09" geburtsdatum="1986-01-07" uid="ATU81429606" kennziffer="R153P559B">MIROSLOV Daniel</scheinfirma>
   <scheinfirma anschrift="1230 Wien, Brunner Straße 69" veroeffentlicht="2022-05-20" rechtskraeftig="2022-04-27" fbnr="512660m" uid="ATU74469229">Mislai e.U.</scheinfirma>
@@ -1365,6 +1367,7 @@
   <scheinfirma anschrift="1110 Wien, Simmeringer Hauptstraße 177-179" veroeffentlicht="2024-12-17" rechtskraeftig="2024-12-16" seit="2024-09-11" fbnr="602917v" uid="ATU79396618" kennziffer="R139X0036">Safety Services Aiad Gmbh in Liquidation</scheinfirma>
   <scheinfirma anschrift="1230 Wien, Kirchenplatz 6" veroeffentlicht="2024-09-09" rechtskraeftig="2024-08-14" seit="2022-11-05" fbnr="592125y" kennziffer="R137D1082">Sahin MS GmbH</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Muhrengasse 55" veroeffentlicht="2024-10-01" rechtskraeftig="2024-09-11" seit="2024-01-18" fbnr="371841a" uid="ATU68282734" kennziffer="R043Y736O">SAJDA Handels GmbH</scheinfirma>
+  <scheinfirma anschrift="1230 Wien, Mosetiggasse 1A" veroeffentlicht="2026-11-24" rechtskraeftig="2026-11-24" seit="2024-01-01" fbnr="551826i" uid="ATU76902559" kennziffer="R127P374N">S.A.J.O. Bau GmbH</scheinfirma>
   <scheinfirma anschrift="8700 Leoben, Erzherzog Johann-Straße 9" veroeffentlicht="2025-06-30" rechtskraeftig="2025-06-24" seit="2025-02-05" fbnr="420729w" uid="ATU68968049" kennziffer="R091X185W">Sal Immobilien GmbH</scheinfirma>
   <scheinfirma anschrift="1170 Wien, Hernalser Hauptstraße 9" veroeffentlicht="2026-08-25" rechtskraeftig="2026-08-22" seit="2025-06-01" geburtsdatum="1988-07-18" uid="ATU82277858" kennziffer="R157D349N">SALAY Michal</scheinfirma>
   <scheinfirma anschrift="8020 Graz, Ghegagasse 27a" veroeffentlicht="2022-02-24" rechtskraeftig="2022-02-14" fbnr="200417g" uid="ATU60853115">SAMO Bau GmbH</scheinfirma>
