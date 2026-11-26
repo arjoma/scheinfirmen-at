@@ -2,7 +2,7 @@
 
 | Stand | Gesamt | Erster Eintrag |
 |-------|-------:|----------------|
-| 2026-11-24T13:23:29 | 1725 | 2016-04-01 |
+| 2026-11-26T11:47:52 | 1727 | 2016-04-01 |
 
 ## Verlauf
 
@@ -16,15 +16,14 @@ config:
 xychart-beta
     title "Scheinfirmen: Gesamtanzahl"
     x-axis "Jahr" 2016 --> 2026
-    y-axis "Anzahl" 0 --> 1775
-    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 350, 360, 370, 383, 387, 399, 409, 424, 433, 438, 442, 451, 452, 460, 476, 484, 492, 495, 497, 507, 521, 537, 553, 569, 578, 597, 625, 633, 647, 664, 677, 687, 709, 727, 748, 766, 775, 800, 833, 861, 917, 977, 1000, 1031, 1053, 1093, 1134, 1169, 1192, 1216, 1236, 1264, 1336, 1392, 1450, 1482, 1520, 1586, 1652, 1692, 1725]
+    y-axis "Anzahl" 0 --> 1777
+    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 350, 360, 370, 383, 387, 399, 409, 424, 433, 438, 442, 451, 452, 460, 476, 484, 492, 495, 497, 507, 521, 537, 553, 569, 578, 597, 625, 633, 647, 664, 677, 687, 709, 727, 748, 766, 775, 800, 833, 861, 917, 977, 1000, 1031, 1053, 1093, 1134, 1169, 1192, 1216, 1236, 1264, 1336, 1392, 1450, 1482, 1520, 1586, 1652, 1692, 1727]
 ```
 
 ## Neueste Scheinfirmen (letzte 30 Tage)
 
 | Name | UID | Anschrift |
 |------|-----|-----------|
-| ABEVA Handels GmbH | ATU81356523 | 1100 Wien, Hauffgasse 17 |
 | AMELIS Bau GmbH | ATU68542918 | 1150 Wien, Stutterheimstraße 16-18 |
 | All-in Trockenbau GmbH | ATU74567426 | 1010 Wien, Kohlmarkt 8-10 |
 | BAKRO Bertalan | ATU82731947 | 1160 Wien, Hasnerstraße 82/6 |
@@ -45,24 +44,20 @@ xychart-beta
 | KESIREDDY Srikanth Reddy | ATU82270249 | 1140 Wien, Hütteldorfer Straße 181 |
 | Kulov GmbH | ATU75629205 | 9020 Klagenfurt/Wörthersee, Pischeldorfer Straße 270 |
 | LAYA Lerchenfeldergürtel 55A Pro GmbH | ATU72368047 | 1160 Wien, Gablenzgasse 14 |
-| LIV Living Concepts GmbH |  | 9500 Villach, Kärntner Straße 8 |
-| Lamberts Holding GmbH |  | 1170 Wien, Schulthessgasse 3 |
 | MEIR Consulting & Immobilien GmbH | ATU61762569 | 1020 Wien, Taborstraße 75A |
 | MINOX Sanierung GmbH | ATU82356638 | 1120 Wien, Pohlgasse 23 |
 | MORAVEC Bau GmbH | ATU74596546 | 1230 Wien, Slamastraße 43/3A |
+| MS Procrew GmbH | ATU83321727 | 1220 Wien, Schillingstraße 14A |
 | MYT GmbH | ATU82959657 | 1210 Wien, Hofherr-Schrantz-Gasse 2 |
 | N.E. Pro Bau & Clean GmbH | ATU66788522 | 1210 Wien, Prager Straße 52 |
-| NEMETH Levente Gabor | ATU82789939 | 1100 Wien, Rieplstraße 8 |
-| PAMIDALA Venkata Sai Teja | ATU82680537 | 1100 Wien, Jagdgasse 36 |
-| PETROVS Vitalijs | ATU83199548 | 1100 Wien, Fernkorngasse 36 |
 | PREDESCU Ionut-Lucian | ATU81508469 | 6020 Innsbruck, Dr.-Stumpf-Straße 57 |
 | Pflasterprinz GmbH | ATU82727024 | 1100 Wien, Absberggasse 29/1/39 |
 | Power Clean KFZ GmbH | ATU82147614 | 5071 Wals-Siezenheim, Dr.-Hans-Lechner-Straße 6 |
+| Primawerk GmbH | ATU82481912 | 4020 Linz, Wiener Straße 77 |
 | Prog Up GmbH | ATU80501645 | 1220 Wien, Schillingstraße 14A |
 | Project RK GmbH | ATU75880067 | 1210 Wien, Schillgasse 16 |
 | S.A.J.O. Bau GmbH | ATU76902559 | 1230 Wien, Mosetiggasse 1A |
 | SABAU Elisaveta-Georgeta | ATU80258524 | 6020 Innsbruck, Dr.-Stumpf-Straße 57/3 |
-| SAMT e.U. | ATU81730548 | 1220 Wien, Haberergasse 5/6 |
 | TCI Technical Center for Innovations GmbH | ATU72598824 | 1160 Wien, Hasnerstraße 82 |
 | VAJDA Krisztian | ATU82943148 | 1140 Wien, Dreyhausenstraße 5/15a |
 | VANAMALA Rashmitha | ATU82172346 | 1160 Wien, Herbststraße 47 |
