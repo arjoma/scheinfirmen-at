@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-11-27" zeit="11:47:04" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1729">
+<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-11-30" zeit="12:29:23" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1730">
   <scheinfirma anschrift="1100 Wien, Quellenstraße 145" veroeffentlicht="2023-12-14" rechtskraeftig="2023-12-12" fbnr="597821z" uid="ATU79209223">A &amp; HK Bau und Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Rembrandtstraße 15" veroeffentlicht="2025-01-21" rechtskraeftig="2025-01-11" seit="2024-06-06" fbnr="575302h" uid="ATU78016816" kennziffer="R133R5574">A &amp; U Teambau GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Siegfriedgasse 23, Tor 1" veroeffentlicht="2018-12-04" rechtskraeftig="2018-11-22" fbnr="476240d" uid="ATU72572156">AAS Installationen GmbH</scheinfirma>
@@ -1427,6 +1427,7 @@
   <scheinfirma anschrift="1100 Wien, Senefeldergasse 77" veroeffentlicht="2026-06-08" rechtskraeftig="2026-06-03" seit="2022-11-17" geburtsdatum="2003-08-02" uid="ATU79386335" kennziffer="R137R152P">SINGH Harsimren</scheinfirma>
   <scheinfirma anschrift="2103 Langenzersdorf, An den Schanzen 1/1" veroeffentlicht="2025-09-22" rechtskraeftig="2025-09-12" seit="2023-10-06" geburtsdatum="1996-06-28" uid="ATU81257505" kennziffer="R142J9356">SINGH Hirdepal</scheinfirma>
   <scheinfirma anschrift="1170 Wien, Bergsteiggasse 8" veroeffentlicht="2025-08-06" rechtskraeftig="2025-08-02" seit="2023-01-19" geburtsdatum="1998-12-10" uid="ATU79221646" kennziffer="R138I9427">SINGH Jarmanjit</scheinfirma>
+  <scheinfirma anschrift="1150 Wien, Preysinggasse 27" veroeffentlicht="2026-12-01" rechtskraeftig="2026-11-25" seit="2024-07-23" geburtsdatum="1995-03-01" uid="ATU82868229" kennziffer="R151E0697">SINGH Loveheet</scheinfirma>
   <scheinfirma anschrift="1070 Wien, Lerchenfelder Gürtel 12" veroeffentlicht="2025-04-02" rechtskraeftig="2025-03-25" seit="2023-11-22" geburtsdatum="1990-04-25" uid="ATU80459549" kennziffer="R143S886Y">SINGH Mandeep Singh</scheinfirma>
   <scheinfirma anschrift="1150 Wien, Mariahilfer Gürtel 31" veroeffentlicht="2025-09-10" rechtskraeftig="2025-09-04" seit="2022-09-15" geburtsdatum="1998-02-12" uid="ATU78523402" kennziffer="R136D360A">SINGH Manpreet</scheinfirma>
   <scheinfirma anschrift="1120 Wien, Arndtstraße 6" veroeffentlicht="2026-05-20" rechtskraeftig="2026-05-18" seit="2022-12-20" geburtsdatum="1999-09-16" uid="ATU79221557" kennziffer="R138E596Y">SINGH Nishan</scheinfirma>
