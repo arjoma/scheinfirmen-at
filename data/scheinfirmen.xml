@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-11-30" zeit="12:29:23" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1730">
+<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-12-01" zeit="20:08:31" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1736">
   <scheinfirma anschrift="1100 Wien, Quellenstraße 145" veroeffentlicht="2023-12-14" rechtskraeftig="2023-12-12" fbnr="597821z" uid="ATU79209223">A &amp; HK Bau und Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Rembrandtstraße 15" veroeffentlicht="2025-01-21" rechtskraeftig="2025-01-11" seit="2024-06-06" fbnr="575302h" uid="ATU78016816" kennziffer="R133R5574">A &amp; U Teambau GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Siegfriedgasse 23, Tor 1" veroeffentlicht="2018-12-04" rechtskraeftig="2018-11-22" fbnr="476240d" uid="ATU72572156">AAS Installationen GmbH</scheinfirma>
@@ -67,6 +67,7 @@
   <scheinfirma anschrift="1100 Wien, Sonnleithnergasse 53" veroeffentlicht="2023-08-01" rechtskraeftig="2023-07-29" fbnr="530113d" uid="ATU75452109">A.L.U.G. GmbH</scheinfirma>
   <scheinfirma anschrift="1050 Wien, Schönbrunner Straße 133" veroeffentlicht="2026-03-10" rechtskraeftig="2026-03-06" seit="2025-01-30" fbnr="528292a" uid="ATU75406936" kennziffer="R120S279K">ALXPYZ Handelsgesellschaft m.b.H.</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Senefeldergasse 13" veroeffentlicht="2025-06-10" rechtskraeftig="2025-05-30" seit="2024-12-24" geburtsdatum="1995-01-01" kennziffer="R153R449O">ALZERGAN Mohamed</scheinfirma>
+  <scheinfirma anschrift="5023 Salzburg, Bachgasse 57" veroeffentlicht="2026-12-01" rechtskraeftig="2026-11-25" seit="2023-07-04" fbnr="607600f" uid="ATU79633103" kennziffer="R141B367R">A&amp;M Handels GmbH in Liquidation</scheinfirma>
   <scheinfirma anschrift="1200 Wien, Salzachstraße 11" veroeffentlicht="2025-05-19" rechtskraeftig="2025-05-14" seit="2024-12-17" fbnr="607323y" uid="ATU79613759" kennziffer="R141A485V">A.M. Transport GmbH</scheinfirma>
   <scheinfirma anschrift="1140 Wien, Felbigergasse 45/12/EG" veroeffentlicht="2025-11-12" rechtskraeftig="2025-11-11" seit="2024-01-25" fbnr="498060t" uid="ATU75447189" kennziffer="R113T513D">AMAS Bau GmbH in Liquidation</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Mexikoplatz 22" veroeffentlicht="2025-08-01" rechtskraeftig="2025-07-28" seit="2024-09-07" fbnr="455032s" uid="ATU71923047" kennziffer="R101Y734L">Amedov Gastro GmbH</scheinfirma>
@@ -377,6 +378,7 @@
   <scheinfirma anschrift="1140 Wien, Dreyhausenstraße 9" veroeffentlicht="2025-10-22" rechtskraeftig="2025-09-16" seit="2024-11-08" fbnr="502698m" uid="ATU74015512" kennziffer="R114P0501">Daqvest GmbH</scheinfirma>
   <scheinfirma anschrift="1140 Wien, Wolfersberggasse 10" veroeffentlicht="2024-02-22" rechtskraeftig="2024-02-16" seit="2023-02-21" geburtsdatum="1981-10-08" uid="ATU79017145" kennziffer="R137Z446H">DARAGO Jozsef</scheinfirma>
   <scheinfirma anschrift="1110 Wien, Sedlitzkygasse 22" veroeffentlicht="2023-01-12" rechtskraeftig="2023-01-06" geburtsdatum="1963-04-07" uid="ATU75235719">DARIE Florin</scheinfirma>
+  <scheinfirma anschrift="5020 Salzburg, Gaswerkgasse 6A/4" veroeffentlicht="2026-12-01" rechtskraeftig="2026-11-11" seit="2025-11-25" fbnr="651947x" uid="ATU82630137" kennziffer="R155R042E">DataDrive GmbH</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Humboldtgasse 25" veroeffentlicht="2026-04-27" rechtskraeftig="2026-04-18" seit="2025-02-25" geburtsdatum="2006-09-01" uid="ATU81779602" kennziffer="R154T319N">DAVID Renato</scheinfirma>
   <scheinfirma anschrift="1170 Wien, Hernalser Hauptstraße 189" veroeffentlicht="2025-05-06" rechtskraeftig="2025-04-25" seit="2024-10-02" fbnr="613661v" uid="ATU80140848" kennziffer="R142I6480">DCM Express KG</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Columbusgasse 36" veroeffentlicht="2022-04-29" rechtskraeftig="2022-02-14" fbnr="495922y" uid="ATU73667524">DCpoint GmbH</scheinfirma>
@@ -857,6 +859,7 @@
   <scheinfirma anschrift="1220 Wien, Groß-Enzersdorfer Straße 70" veroeffentlicht="2024-11-12" rechtskraeftig="2024-10-18" seit="2024-03-27" fbnr="594069g" uid="ATU80117838" kennziffer="R138J3166">KS HANDELS KG</scheinfirma>
   <scheinfirma anschrift="8042 Graz, Styriastraße 6" veroeffentlicht="2023-06-26" rechtskraeftig="2023-06-14" fbnr="484899m" uid="ATU73012848">KSA Bau- und Handelsgesellschaft mbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Prager Straße 11" veroeffentlicht="2025-02-25" rechtskraeftig="2025-02-15" seit="2024-07-30" fbnr="630627v" uid="ATU80841724" kennziffer="R150I284N">KSA Personal KG</scheinfirma>
+  <scheinfirma anschrift="1150 Wien, Lehnergasse 7" veroeffentlicht="2026-12-01" rechtskraeftig="2026-11-13" seit="2025-10-07" fbnr="532040m" uid="ATU75469146" kennziffer="R121Q1921">KSILON GmbH</scheinfirma>
   <scheinfirma anschrift="1230 Wien, Richard-Strauss-Straße 20" veroeffentlicht="2025-09-23" rechtskraeftig="2025-09-22" seit="2023-11-08" fbnr="615303h" uid="ATU80082223" kennziffer="R142Y607C">KSRK Logistik GmbH</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Schmelzgasse 10" veroeffentlicht="2020-08-20" rechtskraeftig="2020-07-27" fbnr="491423g" uid="ATU73479559">KST Transport GmbH</scheinfirma>
   <scheinfirma anschrift="1160 Wien, Maroltingergasse 57" veroeffentlicht="2023-01-02" rechtskraeftig="2022-12-22" fbnr="301482g" uid="ATU64998514">Kula Projekt Bau GmbH</scheinfirma>
@@ -997,6 +1000,7 @@
   <scheinfirma anschrift="1060 Wien, Eisvogelgasse 6" veroeffentlicht="2025-02-19" rechtskraeftig="2025-02-12" seit="2019-08-26" fbnr="511644v" uid="ATU74420156" kennziffer="R116S727G">McPack GmbH</scheinfirma>
   <scheinfirma anschrift="1090 Wien, Althanstraße 33" veroeffentlicht="2025-09-02" rechtskraeftig="2025-08-16" seit="2019-04-12" fbnr="510622s" uid="ATU74245836">MD Express Transporte e.U.</scheinfirma>
   <scheinfirma anschrift="1200 Wien, Treustraße 7" veroeffentlicht="2025-07-02" rechtskraeftig="2025-06-27" seit="2024-09-12" fbnr="458482p" uid="ATU71369039" kennziffer="R102Z091K">MDH Projektmanagement GmbH</scheinfirma>
+  <scheinfirma anschrift="5023 Salzburg, Linzer Bundesstraße 24A" veroeffentlicht="2026-12-01" rechtskraeftig="2026-11-11" seit="2025-10-25" fbnr="641367m" uid="ATU81615156" kennziffer="R153N068B">MDM21 GmbH</scheinfirma>
   <scheinfirma anschrift="1170 Wien, Hernalser Hauptstraße 9" veroeffentlicht="2025-03-19" rechtskraeftig="2025-03-14" seit="2023-12-28" geburtsdatum="1993-05-09" uid="ATU80139226" kennziffer="R144G2711">MEDINA Nubierkis Veronica</scheinfirma>
   <scheinfirma anschrift="1120 Wien, Tivoligasse 16/3" veroeffentlicht="2018-09-28" rechtskraeftig="2018-09-24" fbnr="478592m" uid="ATU72622389">M.E.E. GmbH</scheinfirma>
   <scheinfirma anschrift="5023 Salzburg, Finkenstraße 2" veroeffentlicht="2023-12-13" rechtskraeftig="2023-12-07" geburtsdatum="1990-07-10">MEHMED Melek</scheinfirma>
@@ -1129,6 +1133,7 @@
   <scheinfirma anschrift="1150 Wien, Europaplatz 2" veroeffentlicht="2026-09-24" rechtskraeftig="2026-08-07" seit="2025-10-07" fbnr="609384d" uid="ATU81255801" kennziffer="R141L238J">NITTIFIXX Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Hofherr-Schrantz-Gasse 2" veroeffentlicht="2020-12-18" rechtskraeftig="2020-12-11" fbnr="504282t" uid="ATU73961536">N.M.K. HandelsgesmbH</scheinfirma>
   <scheinfirma anschrift="2111 Tresdorf, Gewerbering 1" veroeffentlicht="2025-10-27" rechtskraeftig="2025-10-24" seit="2024-10-24" fbnr="446682k" uid="ATU70339724" kennziffer="R099I4073">NN Bau und Sanierung GmbH</scheinfirma>
+  <scheinfirma anschrift="1030 Wien, Landstraßer Hauptstraße 131" veroeffentlicht="2026-12-01" rechtskraeftig="2026-11-18" seit="2024-05-03" geburtsdatum="1990-05-11" uid="ATU80602108" kennziffer="R148Y113K">NOCHEV Stefan Dimitrov</scheinfirma>
   <scheinfirma anschrift="1230 Wien, Elisenstraße 23" veroeffentlicht="2025-09-22" rechtskraeftig="2025-05-10" seit="2024-02-08" fbnr="427376w" uid="ATU69405547" kennziffer="R093W702F">NOMA Dienstleistungs KG</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Brünner Straße 76" veroeffentlicht="2021-12-07" rechtskraeftig="2021-11-19" fbnr="504400s" uid="ATU73884567">Nordteam GmbH</scheinfirma>
   <scheinfirma anschrift="1190 Wien, Sieveringer Straße 91" veroeffentlicht="2023-09-22" rechtskraeftig="2023-09-15" fbnr="484354k" uid="ATU73015658">NORTA Handels GmbH in Liquidation</scheinfirma>
@@ -1145,6 +1150,7 @@
   <scheinfirma anschrift="2320 Schwechat, Wiener Straße 27" veroeffentlicht="2026-05-13" rechtskraeftig="2026-04-30" seit="2023-07-08" fbnr="607993h" uid="ATU81441209" kennziffer="R141D646K">Ö&amp;I CLEAN group Austria GmbH</scheinfirma>
   <scheinfirma anschrift="1220 Wien, Hirschstettner Straße 79" veroeffentlicht="2025-08-11" rechtskraeftig="2025-08-07" seit="2024-11-06" fbnr="538056i" uid="ATU75770426" kennziffer="R122X114L">OI Projekt Lichtenwörth GmbH</scheinfirma>
   <scheinfirma anschrift="1140 Wien, Lützowgasse 12-14" veroeffentlicht="2021-06-09" rechtskraeftig="2021-06-03" fbnr="513975x" uid="ATU74559569">OKO Bau GmbH</scheinfirma>
+  <scheinfirma anschrift="1020 Wien, Floßgasse 1A/1" veroeffentlicht="2026-12-01" rechtskraeftig="2026-11-18" seit="2026-04-25" fbnr="563957z" uid="ATU77524118" kennziffer="R130T919B">Okotech Technik GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Werndlgasse 14-18/11/4" veroeffentlicht="2016-09-19" rechtskraeftig="2016-08-09" fbnr="325109b" uid="ATU65018606">OKTAV GmbH</scheinfirma>
   <scheinfirma anschrift="2700 Wr. Neustadt, Grazerstraße 41" veroeffentlicht="2018-10-01" rechtskraeftig="2018-10-01" fbnr="329670i" uid="ATU65024537">ÖKZ Unternehmensberatungs GmbH</scheinfirma>
   <scheinfirma anschrift="3463 Stetteldorf/Wagram, Ortsstraße 18" veroeffentlicht="2024-09-13" rechtskraeftig="2024-08-29" seit="2023-02-01" fbnr="401539z" uid="ATU68136288" kennziffer="R084P079N">Olah Andrej GmbH</scheinfirma>
