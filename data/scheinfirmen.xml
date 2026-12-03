@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-12-01" zeit="20:08:31" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1736">
+<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-12-03" zeit="01:20:07" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1738">
   <scheinfirma anschrift="1100 Wien, Quellenstraße 145" veroeffentlicht="2023-12-14" rechtskraeftig="2023-12-12" fbnr="597821z" uid="ATU79209223">A &amp; HK Bau und Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Rembrandtstraße 15" veroeffentlicht="2025-01-21" rechtskraeftig="2025-01-11" seit="2024-06-06" fbnr="575302h" uid="ATU78016816" kennziffer="R133R5574">A &amp; U Teambau GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Siegfriedgasse 23, Tor 1" veroeffentlicht="2018-12-04" rechtskraeftig="2018-11-22" fbnr="476240d" uid="ATU72572156">AAS Installationen GmbH</scheinfirma>
@@ -556,6 +556,7 @@
   <scheinfirma anschrift="1020 Wien, Rotensterngasse 13" veroeffentlicht="2023-02-15" rechtskraeftig="2023-02-10" fbnr="512507m" uid="ATU74430127">Gamont GmbH</scheinfirma>
   <scheinfirma anschrift="1200 Wien, Pöchlarnstraße 20" veroeffentlicht="2026-05-11" rechtskraeftig="2026-05-04" seit="2024-12-14" geburtsdatum="1993-12-11" uid="ATU81469545" kennziffer="R153O569P">GANEL Miklos</scheinfirma>
   <scheinfirma anschrift="1130 Wien, Konrad-Duden-Gasse 58" veroeffentlicht="2026-08-06" rechtskraeftig="2026-07-30" seit="2026-05-18" geburtsdatum="2000-12-25" uid="ATU83335268" kennziffer="R162O390D">GANYI Maria</scheinfirma>
+  <scheinfirma anschrift="1120 Wien, Tichtelgasse 21" veroeffentlicht="2026-12-02" rechtskraeftig="2026-11-25" seit="2017-02-01" geburtsdatum="1968-02-22" uid="ATU73178848" kennziffer="R098M5955">GARIPALLI Rajaram</scheinfirma>
   <scheinfirma anschrift="1220 Wien, Seefeldergasse 50" veroeffentlicht="2025-02-25" rechtskraeftig="2025-02-05" seit="2024-09-26" fbnr="466738f" uid="ATU72010959" kennziffer="R105K254Q">Gashi Construction GmbH</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Rueppgasse 2/2.6" veroeffentlicht="2026-02-03" rechtskraeftig="2026-02-03" seit="2025-08-20" fbnr="659232i" kennziffer="R157S3485">GASTRO EXPRESS KG</scheinfirma>
   <scheinfirma anschrift="1200 Wien, Handelskai 94-96" veroeffentlicht="2024-09-05" rechtskraeftig="2024-08-20" seit="2023-02-17" fbnr="579141d" uid="ATU78401524" kennziffer="R134B116X">GC Crodex Bau GmbH</scheinfirma>
@@ -683,7 +684,6 @@
   <scheinfirma anschrift="1050 Wien, Straußengasse 3" veroeffentlicht="2026-04-02" rechtskraeftig="2026-04-01" seit="2025-03-13" fbnr="649052p" uid="ATU82227412" kennziffer="R155A1727">Horizons Kitchen KG</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Columbusgasse 69" veroeffentlicht="2022-05-02" rechtskraeftig="2022-04-20" geburtsdatum="1971-11-03">HORVAT Alexandru</scheinfirma>
   <scheinfirma anschrift="1170 Wien, Frauenfelderstraße 15" veroeffentlicht="2025-03-28" rechtskraeftig="2025-03-20" seit="2023-11-12" geburtsdatum="1982-04-24" uid="ATU80457319">HORVAT Monika</scheinfirma>
-  <scheinfirma anschrift="8160 Weiz, Roseggergasse 11" veroeffentlicht="2021-11-30" rechtskraeftig="2021-11-22" geburtsdatum="2000-11-04" uid="ATU75228745">HORVATH Angela</scheinfirma>
   <scheinfirma anschrift="1120 Wien, Rennbahnweg 27" veroeffentlicht="2025-02-25" rechtskraeftig="2025-02-21" seit="2024-05-28" geburtsdatum="1992-03-31" uid="ATU80828179" kennziffer="R149Y763R">HORVATH Daniel</scheinfirma>
   <scheinfirma anschrift="1170 Wien, Blumengasse 49" veroeffentlicht="2024-01-17" rechtskraeftig="2023-12-28" geburtsdatum="1985-10-21">HORVATH Daniel</scheinfirma>
   <scheinfirma anschrift="1150 Wien, Storchengasse 17" veroeffentlicht="2026-09-29" rechtskraeftig="2026-09-25" seit="2024-04-19" geburtsdatum="1997-06-11" uid="ATU80596589" kennziffer="R148Y349H">HORVATH Klaudia</scheinfirma>
@@ -762,6 +762,7 @@
   <scheinfirma anschrift="7503 Großpetersdorf, Raiffeisenplatz 1" veroeffentlicht="2026-11-04" rechtskraeftig="2026-09-18" seit="2022-08-30" geburtsdatum="1966-11-09" uid="ATU79403316" kennziffer="R136I7570">JAMBOR Gabor</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Quellenstraße 43" veroeffentlicht="2026-03-13" rechtskraeftig="2026-03-10" seit="2025-02-27" geburtsdatum="1997-03-21" uid="ATU81775125" kennziffer="R154U607U">JAMBOR Katalin Dzsenifer</scheinfirma>
   <scheinfirma anschrift="1180 Wien, Mitterberggasse 32" veroeffentlicht="2025-12-10" rechtskraeftig="2025-11-26" seit="2025-07-03" fbnr="591615y" uid="ATU79151329" kennziffer="R136Z393A">JasenCO GmbH</scheinfirma>
+  <scheinfirma anschrift="1120 Wien, Tichtelgasse 21/20" veroeffentlicht="2026-12-02" rechtskraeftig="2026-11-25" seit="2016-02-11" fbnr="445677h" uid="ATU70340758" kennziffer="R099N844P">Jaswinder Pal Kleintransport KG</scheinfirma>
   <scheinfirma anschrift="2700 Wiener Neustadt, Petersgasse 12" veroeffentlicht="2017-09-06" rechtskraeftig="2017-09-04" fbnr="318701d" uid="ATU64897268">JD Transport GmbH</scheinfirma>
   <scheinfirma anschrift="1010 Wien, Marc-Aurel-Straße 7" veroeffentlicht="2026-09-01" rechtskraeftig="2026-08-27" seit="2025-02-01" fbnr="552849p" uid="ATU76885658" kennziffer="R127E5578">JG Hausbetreuung &amp; Reinigungs GmbH</scheinfirma>
   <scheinfirma anschrift="4490 St.Florian, Pummerinplatz 2" veroeffentlicht="2025-06-10" rechtskraeftig="2025-05-28" seit="2023-06-19" fbnr="486528h" uid="ATU73135859" kennziffer="R110T167I">JH Handel GmbH</scheinfirma>
@@ -1281,6 +1282,7 @@
   <scheinfirma anschrift="1200 Wien, Allerheiligenplatz 3" veroeffentlicht="2026-02-04" rechtskraeftig="2026-02-02" seit="2025-03-13" geburtsdatum="2005-11-16" uid="ATU81904478" kennziffer="R155B660T">PUSKA Boris</scheinfirma>
   <scheinfirma anschrift="1010 Wien, Grillparzerstraße 5" veroeffentlicht="2025-03-24" rechtskraeftig="2025-03-18" seit="2018-05-04" geburtsdatum="1978-04-03">PUSZTAI Zsolt</scheinfirma>
   <scheinfirma anschrift="4600 Wels, Bahnhofstraße 22/2" veroeffentlicht="2016-04-22" rechtskraeftig="2016-04-21" fbnr="394849k" uid="ATU68042316">PUTZKOLONNE GmbH</scheinfirma>
+  <scheinfirma anschrift="2103 Langenzersdorf, Lagerstraße 23a" veroeffentlicht="2026-12-02" rechtskraeftig="2026-12-02" seit="2025-12-29" geburtsdatum="1992-08-20">QABOU Adel</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Laxenburger Straße 123-125" veroeffentlicht="2022-02-02" rechtskraeftig="2022-01-28" fbnr="561597d" uid="ATU77360525">QLA Bau GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Hofherr-Schrantz-Gasse 2" veroeffentlicht="2026-08-17" rechtskraeftig="2026-08-15" seit="2026-05-21" fbnr="610789w" uid="ATU79969358" kennziffer="R141S2050">QPV Invest GmbH</scheinfirma>
   <scheinfirma anschrift="1220 Wien, Quadenstraße 8" veroeffentlicht="2022-08-24" rechtskraeftig="2022-05-19" fbnr="499498g" uid="ATU73746306">Quality Staff Personalvermittl GmbH</scheinfirma>
