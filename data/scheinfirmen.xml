@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-12-04" zeit="04:05:37" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1745">
+<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-12-05" zeit="11:36:58" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1746">
   <scheinfirma anschrift="1100 Wien, Quellenstraße 145" veroeffentlicht="2023-12-14" rechtskraeftig="2023-12-12" fbnr="597821z" uid="ATU79209223">A &amp; HK Bau und Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Rembrandtstraße 15" veroeffentlicht="2025-01-21" rechtskraeftig="2025-01-11" seit="2024-06-06" fbnr="575302h" uid="ATU78016816" kennziffer="R133R5574">A &amp; U Teambau GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Siegfriedgasse 23, Tor 1" veroeffentlicht="2018-12-04" rechtskraeftig="2018-11-22" fbnr="476240d" uid="ATU72572156">AAS Installationen GmbH</scheinfirma>
@@ -1551,6 +1551,7 @@
   <scheinfirma anschrift="1020 Wien, Franzensbrückenstraße 14" veroeffentlicht="2025-04-23" rechtskraeftig="2025-04-16" seit="2024-11-18" fbnr="571264w" uid="ATU77837708" kennziffer="R132L5138">Szekely Handels GmbH</scheinfirma>
   <scheinfirma anschrift="7503 Großpetersdorf, Raiffeisenplatz 1" veroeffentlicht="2026-10-08" rechtskraeftig="2026-09-29" seit="2023-01-16" geburtsdatum="1964-06-19" uid="ATU79297814" kennziffer="R139Q306E">SZEKERES Istvan</scheinfirma>
   <scheinfirma anschrift="1100 Wien, Leebgasse 45/1C" veroeffentlicht="2026-10-05" rechtskraeftig="2026-10-01" seit="2026-03-27" geburtsdatum="1982-10-23" uid="ATU83215637" kennziffer="R161X633A">SZILAGYI Maria Magdolna</scheinfirma>
+  <scheinfirma anschrift="1100 Wien, Leebgasse 45" veroeffentlicht="2026-12-04" rechtskraeftig="2026-12-01" seit="2026-03-28" geburtsdatum="1994-01-21" uid="ATU83223414" kennziffer="R161Z022W">SZTOJKANE Nagy Felicia</scheinfirma>
   <scheinfirma anschrift="1170 Wien, Gschwandnergasse 8/11 0" veroeffentlicht="2022-10-18" rechtskraeftig="2022-09-22" geburtsdatum="1981-12-20" uid="ATU75918615">SZUHOGYI Norbert Janos</scheinfirma>
   <scheinfirma anschrift="1150 Wien, Jheringgasse 14/16" veroeffentlicht="2016-07-29" rechtskraeftig="2016-07-18" fbnr="447682g">Takenari e.U.</scheinfirma>
   <scheinfirma anschrift="1220 Wien, Sonnenallee 110" veroeffentlicht="2026-03-18" rechtskraeftig="2026-03-07" seit="2025-12-12" fbnr="541401d" uid="ATU76434878" kennziffer="R123N424A">TAL Building GmbH</scheinfirma>

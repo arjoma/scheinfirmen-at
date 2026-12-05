@@ -2,7 +2,7 @@
 
 | Stand | Gesamt | Erster Eintrag |
 |-------|-------:|----------------|
-| 2026-12-04T04:05:37 | 1745 | 2016-04-01 |
+| 2026-12-05T11:36:58 | 1746 | 2016-04-01 |
 
 ## Verlauf
 
@@ -16,8 +16,8 @@ config:
 xychart-beta
     title "Scheinfirmen: Gesamtanzahl"
     x-axis "Jahr" 2016 --> 2026
-    y-axis "Anzahl" 0 --> 1795
-    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 359, 369, 382, 386, 398, 408, 423, 432, 437, 441, 450, 451, 459, 475, 483, 491, 494, 496, 506, 520, 536, 552, 568, 577, 596, 624, 632, 646, 663, 676, 686, 708, 726, 747, 765, 774, 799, 832, 860, 916, 976, 999, 1030, 1052, 1092, 1133, 1168, 1191, 1215, 1235, 1263, 1335, 1391, 1449, 1481, 1519, 1585, 1651, 1691, 1728, 1745]
+    y-axis "Anzahl" 0 --> 1796
+    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 359, 369, 382, 386, 398, 408, 423, 432, 437, 441, 450, 451, 459, 475, 483, 491, 494, 496, 506, 520, 536, 552, 568, 577, 596, 624, 632, 646, 663, 676, 686, 708, 726, 747, 765, 774, 799, 832, 860, 916, 976, 999, 1030, 1052, 1092, 1133, 1168, 1191, 1215, 1235, 1263, 1335, 1391, 1449, 1481, 1519, 1585, 1651, 1691, 1728, 1746]
 ```
 
 ## Neueste Scheinfirmen (letzte 30 Tage)
@@ -25,7 +25,6 @@ xychart-beta
 | Name | UID | Anschrift |
 |------|-----|-----------|
 | A&M Handels GmbH in Liquidation | ATU79633103 | 5023 Salzburg, Bachgasse 57 |
-| AMELIS Bau GmbH | ATU68542918 | 1150 Wien, Stutterheimstraße 16-18 |
 | Amerkhan CHAGAEV | ATU81791456 | 9500 Villach, Peraustraße 46/1/2 |
 | Bauer Consulting GmbH | ATU65643716 | 8731 Gaal, Puchschachen 50 |
 | Blue Gebäudeservice KG | ATU82695512 | 6020 Innsbruck, Fürstenweg 56 |
@@ -66,8 +65,8 @@ xychart-beta
 | S.A.J.O. Bau GmbH | ATU76902559 | 1230 Wien, Mosetiggasse 1A |
 | SABAU Elisaveta-Georgeta | ATU80258524 | 6020 Innsbruck, Dr.-Stumpf-Straße 57/3 |
 | SINGH Loveheet | ATU82868229 | 1150 Wien, Preysinggasse 27 |
+| SZTOJKANE Nagy Felicia | ATU83223414 | 1100 Wien, Leebgasse 45 |
 | SanLorenzo Development GmbH | ATU78896759 | 1030 Wien, Simmeringer Hauptstraße 24/417 |
-| TCI Technical Center for Innovations GmbH | ATU72598824 | 1160 Wien, Hasnerstraße 82 |
 | Triibeka GmbH | ATU78794048 | 1230 Wien, Talpagasse 1A |
 | VAJDA Krisztian | ATU82943148 | 1140 Wien, Dreyhausenstraße 5/15a |
 | VANAMALA Rashmitha | ATU82172346 | 1160 Wien, Herbststraße 47 |
