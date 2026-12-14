@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-12-10" zeit="17:46:19" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1753">
+<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-12-14" zeit="18:17:07" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1753">
   <scheinfirma anschrift="1100 Wien, Quellenstraße 145" veroeffentlicht="2023-12-14" rechtskraeftig="2023-12-12" fbnr="597821z" uid="ATU79209223">A &amp; HK Bau und Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Rembrandtstraße 15" veroeffentlicht="2025-01-21" rechtskraeftig="2025-01-11" seit="2024-06-06" fbnr="575302h" uid="ATU78016816" kennziffer="R133R5574">A &amp; U Teambau GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Siegfriedgasse 23, Tor 1" veroeffentlicht="2018-12-04" rechtskraeftig="2018-11-22" fbnr="476240d" uid="ATU72572156">AAS Installationen GmbH</scheinfirma>
@@ -23,6 +23,7 @@
   <scheinfirma anschrift="8045 Graz, Ziegelstraße 33c" veroeffentlicht="2020-10-30" rechtskraeftig="2020-10-27" fbnr="514484w" uid="ATU74575989">Admir Hrstic Baugesellschaft m.b.H.</scheinfirma>
   <scheinfirma anschrift="1230 Wien, Birostraße 11/6" veroeffentlicht="2026-06-23" rechtskraeftig="2026-05-30" seit="2026-02-20" fbnr="548644f" uid="ATU76562346" kennziffer="R126D980Q">A.D.M.K. GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Lohnergasse 8" veroeffentlicht="2021-01-11" rechtskraeftig="2020-12-17" fbnr="502379v" uid="ATU74092206">ADO Installationstechnik GmbH</scheinfirma>
+  <scheinfirma anschrift="1100 Wien, Quellenplatz 1" veroeffentlicht="2026-12-14" rechtskraeftig="2026-12-08" seit="2026-01-02" geburtsdatum="1991-03-05" uid="ATU82797118" kennziffer="R159W889G">ADU Viktor</scheinfirma>
   <scheinfirma anschrift="2272 Ringelsdorf-Niederabsdorf, Palterndorfer Straße 248" veroeffentlicht="2026-04-15" rechtskraeftig="2026-04-14" seit="2024-10-01" fbnr="638876z" uid="ATU81120939" kennziffer="R152S205E">AEGIS e.U.</scheinfirma>
   <scheinfirma anschrift="1030 Wien, Reisnerstraße 40" veroeffentlicht="2023-10-04" rechtskraeftig="2023-09-26" fbnr="575130f" uid="ATU78505734">AEGS Immobilien GmbH</scheinfirma>
   <scheinfirma anschrift="3151 St.Pölten, St. Georgener Hauptstraße 128" veroeffentlicht="2025-08-04" rechtskraeftig="2025-07-23" seit="2023-12-01" fbnr="576508g" uid="ATU78064568" kennziffer="R133R5662">AF AUTOZONE KG</scheinfirma>
@@ -1670,7 +1671,6 @@
   <scheinfirma anschrift="1200 Wien, Handelskai 94-96" veroeffentlicht="2024-02-20" rechtskraeftig="2024-02-12" seit="2023-11-29" fbnr="578752g" uid="ATU78071426" kennziffer="R133Z8346">VED Consulting GmbH</scheinfirma>
   <scheinfirma anschrift="1190 Wien, Heiligenstädter Straße 34/2/21" veroeffentlicht="2026-12-09" rechtskraeftig="2026-12-09" seit="2025-02-05" geburtsdatum="1987-05-14" uid="ATU81682458" kennziffer="R154K587I">VEGH Tamas</scheinfirma>
   <scheinfirma anschrift="1200 Wien, Hartlgasse 20/10" veroeffentlicht="2026-08-28" rechtskraeftig="2026-08-21" seit="2026-01-08" geburtsdatum="1987-08-05" uid="ATU82817828" kennziffer="R159X790M">VEGH Tibor</scheinfirma>
-  <scheinfirma anschrift="1150 Wien, Kröllgasse 30/17" veroeffentlicht="2021-12-16" rechtskraeftig="2021-12-01" geburtsdatum="1977-09-09" uid="ATU74905819">VELICHKOV Georgi</scheinfirma>
   <scheinfirma anschrift="1080 Wien, Blindengasse 16" veroeffentlicht="2025-03-24" rechtskraeftig="2025-03-21" seit="2023-05-30" geburtsdatum="1981-09-11" uid="ATU79478405" kennziffer="R140S322L">VELICHKOV Tsvetan Todorov</scheinfirma>
   <scheinfirma anschrift="1080 Wien, Blindengasse 16" veroeffentlicht="2025-03-28" rechtskraeftig="2025-03-25" seit="2023-11-23" geburtsdatum="1998-12-14" uid="ATU80052158" kennziffer="R143R5776">VELIKOV Ilia Asenov</scheinfirma>
   <scheinfirma anschrift="1170 Wien, Helblinggasse 1-3 0" veroeffentlicht="2024-06-05" rechtskraeftig="2024-05-22" seit="2021-11-18" fbnr="569318h" kennziffer="R131Y186F">VELKOVA KG</scheinfirma>
