@@ -2,7 +2,7 @@
 
 | Stand | Gesamt | Erster Eintrag |
 |-------|-------:|----------------|
-| 2026-12-15T22:34:13 | 1754 | 2016-04-01 |
+| 2026-12-16T14:25:21 | 1759 | 2016-04-01 |
 
 ## Verlauf
 
@@ -16,8 +16,8 @@ config:
 xychart-beta
     title "Scheinfirmen: Gesamtanzahl"
     x-axis "Jahr" 2016 --> 2026
-    y-axis "Anzahl" 0 --> 1804
-    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 357, 367, 380, 384, 396, 406, 421, 430, 435, 439, 448, 449, 457, 473, 481, 489, 492, 494, 504, 518, 534, 550, 566, 575, 594, 622, 630, 644, 661, 674, 684, 706, 724, 745, 763, 772, 797, 830, 858, 914, 974, 997, 1028, 1050, 1090, 1131, 1166, 1189, 1213, 1233, 1261, 1333, 1389, 1447, 1479, 1517, 1583, 1649, 1689, 1726, 1754]
+    y-axis "Anzahl" 0 --> 1809
+    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 357, 367, 380, 384, 396, 406, 421, 430, 435, 439, 448, 449, 457, 473, 481, 489, 492, 494, 504, 518, 534, 550, 566, 575, 594, 622, 630, 644, 661, 674, 684, 706, 724, 745, 763, 772, 797, 830, 858, 914, 974, 997, 1028, 1050, 1090, 1131, 1166, 1189, 1213, 1233, 1261, 1333, 1389, 1447, 1479, 1517, 1583, 1649, 1689, 1726, 1759]
 ```
 
 ## Neueste Scheinfirmen (letzte 30 Tage)
@@ -26,6 +26,7 @@ xychart-beta
 |------|-----|-----------|
 | A&M Handels GmbH in Liquidation | ATU79633103 | 5023 Salzburg, Bachgasse 57 |
 | ADU Viktor | ATU82797118 | 1100 Wien, Quellenplatz 1 |
+| APower Holding GmbH in Liquidation | ATU75379779 | 1070 Wien, Halbgasse 18 |
 | Amerkhan CHAGAEV | ATU81791456 | 9500 Villach, Peraustraße 46/1/2 |
 | Blue Gebäudeservice KG | ATU82695512 | 6020 Innsbruck, Fürstenweg 56 |
 | Boto Bau GmbH | ATU83052045 | 1210 Wien, Hofherr-Schrantz-Gasse 2 |
@@ -35,7 +36,7 @@ xychart-beta
 | DUMITRESCU Stefan-Andrei | ATU80772424 | 1100 Wien, Siccardsburggasse 76-78 |
 | DataDrive GmbH | ATU82630137 | 5020 Salzburg, Gaswerkgasse 6A/4 |
 | EAM BUILDING GmbH & Co. KG | ATU72282647 | 1120 Wien, Pohlgasse 23/Lager |
-| Elektro ELLA GmbH | ATU78200313 | 1140 Wien, Ameisgasse 36 |
+| EH Limousinenservice KG | ATU74849827 | 1160 Wien, Thalhaimergasse 47 |
 | GARIPALLI Rajaram | ATU73178848 | 1120 Wien, Tichtelgasse 21 |
 | Gazdag Warenhandels GmbH | ATU82768747 | 1110 Wien, Gräßlplatz 5 |
 | Gebr. SÜZGEN Bau GmbH | ATU81615414 | 1100 Wien, Maria-Rekker-Gasse 1 |
@@ -55,6 +56,7 @@ xychart-beta
 | NOCHEV Stefan Dimitrov | ATU80602108 | 1030 Wien, Landstraßer Hauptstraße 131 |
 | Noah Hrad GmbH | ATU82637256 | 1070 Wien, Halbgasse 18 |
 | Nordhus AT GmbH | ATU80037112 | 1160 Wien, Grundsteingasse 64/1/23 |
+| ON Lichteiche 14 Projektentwickl GmbH | ATU76932045 | 1070 Wien, Halbgasse 18 |
 | Okotech Technik GmbH | ATU77524118 | 1020 Wien, Floßgasse 1A/1 |
 | Power Clean KFZ GmbH | ATU82147614 | 5071 Wals-Siezenheim, Dr.-Hans-Lechner-Straße 6 |
 | Primawerk GmbH | ATU82481912 | 4020 Linz, Wiener Straße 77 |
@@ -67,6 +69,8 @@ xychart-beta
 | SINGH Sukhwinder |  | 1050 Wien, Spengergasse 22 |
 | SZTOJKANE Nagy Felicia | ATU83223414 | 1100 Wien, Leebgasse 45 |
 | SanLorenzo Development GmbH | ATU78896759 | 1030 Wien, Simmeringer Hauptstraße 24/417 |
+| TOM Personal GmbH | ATU76403517 | 1160 Wien, Redtenbachergasse 54 |
+| Technopack - Forschungsgesellschaft für Verpackungstechnologie | ATU78853705 | 1050 Wien, Schönbrunner Straße 133 |
 | Triibeka GmbH | ATU78794048 | 1230 Wien, Talpagasse 1A |
 | Turkuaz EFE GmbH | ATU81388712 | 1210 Wien, Lohnergasse 9 |
 | VAJDA Krisztian | ATU82943148 | 1140 Wien, Dreyhausenstraße 5/15a |
