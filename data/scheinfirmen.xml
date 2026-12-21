@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-12-18" zeit="09:07:11" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1757">
+<scheinfirmen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/arjoma/scheinfirmen-at/main/data/scheinfirmen.xsd" stand="2026-12-21" zeit="09:47:32" quelle="https://service.bmf.gv.at/service/allg/lsu/__Gen_Csv.asp" anzahl="1759">
   <scheinfirma anschrift="1100 Wien, Quellenstraße 145" veroeffentlicht="2023-12-14" rechtskraeftig="2023-12-12" fbnr="597821z" uid="ATU79209223">A &amp; HK Bau und Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1020 Wien, Rembrandtstraße 15" veroeffentlicht="2025-01-21" rechtskraeftig="2025-01-11" seit="2024-06-06" fbnr="575302h" uid="ATU78016816" kennziffer="R133R5574">A &amp; U Teambau GmbH</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Siegfriedgasse 23, Tor 1" veroeffentlicht="2018-12-04" rechtskraeftig="2018-11-22" fbnr="476240d" uid="ATU72572156">AAS Installationen GmbH</scheinfirma>
@@ -807,6 +807,7 @@
   <scheinfirma anschrift="1060 Wien, Eisvogelgasse 6" veroeffentlicht="2025-01-15" rechtskraeftig="2025-01-04" seit="2024-04-01" fbnr="619916t" kennziffer="R146P460Y">Karol Novak Handelsgesellschaft</scheinfirma>
   <scheinfirma anschrift="3100 St.Pölten, Mariazeller Straße 46" veroeffentlicht="2023-10-04" rechtskraeftig="2023-09-27" fbnr="291929h" uid="ATU63354417">Karoly Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1050 Wien, Kliebergasse 9/2" veroeffentlicht="2018-09-17" rechtskraeftig="2018-09-12" fbnr="441800g" uid="ATU70099546">KARPATI-ImpEx Handels GmbH</scheinfirma>
+  <scheinfirma anschrift="1140 Wien, Hütteldorfer Straße 141" veroeffentlicht="2026-12-21" rechtskraeftig="2026-12-11" seit="2026-03-31" geburtsdatum="1996-08-19" kennziffer="R161S028H">KARTALOV Asen</scheinfirma>
   <scheinfirma anschrift="1030 Wien, Schrottgasse 1/1" veroeffentlicht="2017-05-22" rechtskraeftig="2017-05-12" fbnr="410960d" uid="ATU68618748">KAUER Bau &amp; Handels GmbH</scheinfirma>
   <scheinfirma anschrift="1160 Wien, Gablenzgasse 14/3" veroeffentlicht="2026-08-20" rechtskraeftig="2026-08-14" seit="2025-05-15" fbnr="462472g" uid="ATU71707806" kennziffer="R104F057Z">Kavai KG</scheinfirma>
   <scheinfirma anschrift="1210 Wien, Autokaderstraße 7" veroeffentlicht="2025-03-19" rechtskraeftig="2025-03-14" seit="2023-03-06" geburtsdatum="1983-01-01" uid="ATU79463046" kennziffer="R139J723I">KAYTAN Feyzullah</scheinfirma>
@@ -1595,6 +1596,7 @@
   <scheinfirma anschrift="8055 Seiersberg-Pirka, Feldkirchner Straße 111" veroeffentlicht="2026-07-10" rechtskraeftig="2026-07-09" seit="2025-04-17" fbnr="461830m" uid="ATU71643956" kennziffer="R103V202C">TITAN GmbH</scheinfirma>
   <scheinfirma anschrift="4030 Linz, Flötzerweg 117" veroeffentlicht="2022-04-20" rechtskraeftig="2022-03-30" fbnr="519581s" uid="ATU74892878">TIV Immobilienverwaltungs GmbH</scheinfirma>
   <scheinfirma anschrift="1230 Wien, Brändströmgasse 1/18/25" veroeffentlicht="2026-05-11" rechtskraeftig="2026-05-05" seit="2024-12-11" geburtsdatum="1977-11-05" uid="ATU81542546" kennziffer="R153L880O">TLASS Khaled</scheinfirma>
+  <scheinfirma anschrift="1100 Wien, Knöllgasse 66" veroeffentlicht="2026-12-21" rechtskraeftig="2026-12-02" seit="2026-06-16" fbnr="604379v" uid="ATU79782969" kennziffer="R140I711F">TM PHONE TRADE GmbH</scheinfirma>
   <scheinfirma anschrift="1030 Wien, Seidlgasse 17" veroeffentlicht="2024-02-13" rechtskraeftig="2024-02-06" seit="2023-08-01" fbnr="581439h" uid="ATU78229757" kennziffer="R134R7195">TMX Bau &amp; Immobilien Service GmbH</scheinfirma>
   <scheinfirma anschrift="1010 Wien, Sterngasse 3" veroeffentlicht="2021-04-06" rechtskraeftig="2021-03-24" fbnr="448919a" uid="ATU70594038">To Do &amp; Services Dienstleistungs GmbH</scheinfirma>
   <scheinfirma anschrift="1140 Wien, Huttengasse 13" veroeffentlicht="2022-01-13" rechtskraeftig="2022-01-05" fbnr="525283a" uid="ATU75320216">TODA-A-N Bau GmbH</scheinfirma>
