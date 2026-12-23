@@ -2,7 +2,7 @@
 
 | Stand | Gesamt | Erster Eintrag |
 |-------|-------:|----------------|
-| 2026-12-21T09:47:32 | 1759 | 2016-04-01 |
+| 2026-12-23T09:43:08 | 1760 | 2016-04-01 |
 
 ## Verlauf
 
@@ -16,8 +16,8 @@ config:
 xychart-beta
     title "Scheinfirmen: Gesamtanzahl"
     x-axis "Jahr" 2016 --> 2026
-    y-axis "Anzahl" 0 --> 1809
-    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 355, 365, 378, 382, 394, 404, 419, 428, 433, 437, 446, 447, 455, 471, 479, 487, 490, 492, 502, 516, 532, 548, 564, 573, 592, 620, 628, 642, 659, 672, 682, 704, 722, 743, 761, 770, 795, 828, 856, 912, 972, 995, 1026, 1048, 1088, 1129, 1164, 1187, 1211, 1231, 1259, 1331, 1387, 1445, 1477, 1515, 1581, 1647, 1687, 1724, 1759]
+    y-axis "Anzahl" 0 --> 1810
+    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 355, 365, 378, 382, 394, 404, 419, 428, 433, 437, 446, 447, 455, 471, 479, 487, 490, 492, 502, 516, 532, 548, 564, 573, 592, 620, 628, 642, 659, 672, 682, 704, 722, 743, 761, 770, 795, 828, 856, 912, 972, 995, 1026, 1048, 1088, 1129, 1164, 1187, 1211, 1231, 1259, 1331, 1387, 1445, 1477, 1515, 1581, 1647, 1687, 1724, 1760]
 ```
 
 ## Neueste Scheinfirmen (letzte 30 Tage)
@@ -28,11 +28,8 @@ xychart-beta
 | ADU Viktor | ATU82797118 | 1100 Wien, Quellenplatz 1 |
 | APower Holding GmbH in Liquidation | ATU75379779 | 1070 Wien, Halbgasse 18 |
 | Amerkhan CHAGAEV | ATU81791456 | 9500 Villach, Peraustraße 46/1/2 |
-| Boto Bau GmbH | ATU83052045 | 1210 Wien, Hofherr-Schrantz-Gasse 2 |
 | CHAGAEV Zelimkhan | ATU83094036 | 9500 Villach, Peraustraße 46/1/2 |
 | CMI Canalos Bau GmbH | ATU66717029 | 1020 Wien, Praterstraße 1 |
-| CSER Tamas Bela |  | 7503 Großpetersdorf, Raiffeisenplatz 1 |
-| DUMITRESCU Stefan-Andrei | ATU80772424 | 1100 Wien, Siccardsburggasse 76-78 |
 | DataDrive GmbH | ATU82630137 | 5020 Salzburg, Gaswerkgasse 6A/4 |
 | EAM BUILDING GmbH & Co. KG | ATU72282647 | 1120 Wien, Pohlgasse 23/Lager |
 | EH Limousinenservice KG | ATU74849827 | 1160 Wien, Thalhaimergasse 47 |
@@ -48,7 +45,6 @@ xychart-beta
 | MENDI Tamas | ATU83046437 | 1180 Wien, Köhlergasse 5/14 |
 | MINOX Sanierung GmbH | ATU82356638 | 1120 Wien, Pohlgasse 23 |
 | MS Procrew GmbH | ATU83321727 | 1220 Wien, Schillingstraße 14A |
-| N.E. Pro Bau & Clean GmbH | ATU66788522 | 1210 Wien, Prager Straße 52 |
 | NEMETH Zsolt | ATU83070178 | 1180 Wien, Quellenstraße 42-44/1 |
 | NOCHEV Stefan Dimitrov | ATU80602108 | 1030 Wien, Landstraßer Hauptstraße 131 |
 | Noah Hrad GmbH | ATU82637256 | 1070 Wien, Halbgasse 18 |
@@ -70,3 +66,4 @@ xychart-beta
 | Triibeka GmbH | ATU78794048 | 1230 Wien, Talpagasse 1A |
 | Turkuaz EFE GmbH | ATU81388712 | 1210 Wien, Lohnergasse 9 |
 | VEGH Tamas | ATU81682458 | 1190 Wien, Heiligenstädter Straße 34/2/21 |
+| ZAMBO Rita | ATU83474125 | 6850 Dornbirn, Bildgasse 18 |
