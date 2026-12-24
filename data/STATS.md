@@ -2,7 +2,7 @@
 
 | Stand | Gesamt | Erster Eintrag |
 |-------|-------:|----------------|
-| 2026-12-23T09:43:08 | 1760 | 2016-04-01 |
+| 2026-12-24T09:45:43 | 1761 | 2016-04-01 |
 
 ## Verlauf
 
@@ -16,8 +16,8 @@ config:
 xychart-beta
     title "Scheinfirmen: Gesamtanzahl"
     x-axis "Jahr" 2016 --> 2026
-    y-axis "Anzahl" 0 --> 1810
-    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 355, 365, 378, 382, 394, 404, 419, 428, 433, 437, 446, 447, 455, 471, 479, 487, 490, 492, 502, 516, 532, 548, 564, 573, 592, 620, 628, 642, 659, 672, 682, 704, 722, 743, 761, 770, 795, 828, 856, 912, 972, 995, 1026, 1048, 1088, 1129, 1164, 1187, 1211, 1231, 1259, 1331, 1387, 1445, 1477, 1515, 1581, 1647, 1687, 1724, 1760]
+    y-axis "Anzahl" 0 --> 1811
+    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 355, 365, 378, 382, 394, 404, 419, 428, 433, 437, 446, 447, 455, 471, 479, 487, 490, 492, 502, 516, 532, 548, 564, 573, 592, 620, 628, 642, 659, 672, 682, 704, 722, 743, 761, 770, 795, 828, 856, 912, 972, 995, 1026, 1048, 1088, 1129, 1164, 1187, 1211, 1231, 1259, 1331, 1387, 1445, 1477, 1515, 1581, 1647, 1687, 1724, 1761]
 ```
 
 ## Neueste Scheinfirmen (letzte 30 Tage)
@@ -31,9 +31,9 @@ xychart-beta
 | CHAGAEV Zelimkhan | ATU83094036 | 9500 Villach, Peraustraße 46/1/2 |
 | CMI Canalos Bau GmbH | ATU66717029 | 1020 Wien, Praterstraße 1 |
 | DataDrive GmbH | ATU82630137 | 5020 Salzburg, Gaswerkgasse 6A/4 |
-| EAM BUILDING GmbH & Co. KG | ATU72282647 | 1120 Wien, Pohlgasse 23/Lager |
 | EH Limousinenservice KG | ATU74849827 | 1160 Wien, Thalhaimergasse 47 |
 | GARIPALLI Rajaram | ATU73178848 | 1120 Wien, Tichtelgasse 21 |
+| GOBI Transport GmbH |  | 4040 Linz, Freistädter Straße 309a |
 | Gazdag Warenhandels GmbH | ATU82768747 | 1110 Wien, Gräßlplatz 5 |
 | HOPPE Jan Michel |  | 1110 Wien, Miltnerweg 23/16/20 |
 | Holzsieger GmbH | ATU79070425 | 1150 Wien, Felberstraße 22 |
@@ -43,7 +43,6 @@ xychart-beta
 | KSILON GmbH | ATU75469146 | 1150 Wien, Lehnergasse 7 |
 | MDM21 GmbH | ATU81615156 | 5023 Salzburg, Linzer Bundesstraße 24A |
 | MENDI Tamas | ATU83046437 | 1180 Wien, Köhlergasse 5/14 |
-| MINOX Sanierung GmbH | ATU82356638 | 1120 Wien, Pohlgasse 23 |
 | MS Procrew GmbH | ATU83321727 | 1220 Wien, Schillingstraße 14A |
 | NEMETH Zsolt | ATU83070178 | 1180 Wien, Quellenstraße 42-44/1 |
 | NOCHEV Stefan Dimitrov | ATU80602108 | 1030 Wien, Landstraßer Hauptstraße 131 |
@@ -53,7 +52,6 @@ xychart-beta
 | Okotech Technik GmbH | ATU77524118 | 1020 Wien, Floßgasse 1A/1 |
 | Primawerk GmbH | ATU82481912 | 4020 Linz, Wiener Straße 77 |
 | QABOU Adel |  | 2103 Langenzersdorf, Lagerstraße 23a |
-| S.A.J.O. Bau GmbH | ATU76902559 | 1230 Wien, Mosetiggasse 1A |
 | SINGH Loveheet | ATU82868229 | 1150 Wien, Preysinggasse 27 |
 | SINGH Ranbir |  | 1110 Wien, Wildpretstraße 6/15 |
 | SINGH Sahejdeep | ATU79760723 | 1120 Wien, Wolfganggasse 31 |
