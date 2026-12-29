@@ -2,7 +2,7 @@
 
 | Stand | Gesamt | Erster Eintrag |
 |-------|-------:|----------------|
-| 2026-12-28T10:42:56 | 1762 | 2016-04-01 |
+| 2026-12-29T10:26:40 | 1766 | 2016-04-01 |
 
 ## Verlauf
 
@@ -16,8 +16,8 @@ config:
 xychart-beta
     title "Scheinfirmen: Gesamtanzahl"
     x-axis "Jahr" 2016 --> 2026
-    y-axis "Anzahl" 0 --> 1812
-    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 355, 365, 378, 382, 394, 404, 419, 428, 433, 437, 446, 447, 455, 471, 479, 487, 490, 492, 502, 516, 532, 548, 564, 573, 592, 620, 628, 642, 659, 672, 682, 704, 722, 743, 761, 770, 795, 828, 856, 912, 972, 995, 1026, 1048, 1088, 1129, 1164, 1187, 1211, 1231, 1259, 1331, 1387, 1445, 1477, 1515, 1581, 1647, 1687, 1724, 1762]
+    y-axis "Anzahl" 0 --> 1816
+    line [7, 13, 14, 17, 24, 28, 32, 36, 40, 44, 51, 53, 57, 63, 67, 69, 72, 77, 82, 86, 91, 95, 97, 102, 106, 111, 116, 126, 134, 144, 155, 157, 163, 166, 169, 178, 182, 193, 199, 203, 207, 214, 215, 216, 217, 220, 222, 225, 227, 229, 236, 240, 246, 252, 258, 270, 274, 285, 291, 296, 303, 313, 317, 323, 338, 349, 355, 365, 378, 382, 394, 404, 419, 428, 433, 437, 446, 447, 455, 471, 479, 487, 490, 492, 502, 516, 532, 548, 564, 573, 592, 620, 628, 642, 659, 672, 682, 703, 721, 742, 760, 769, 794, 827, 855, 911, 971, 994, 1025, 1047, 1087, 1128, 1163, 1186, 1210, 1230, 1258, 1330, 1386, 1444, 1476, 1514, 1580, 1646, 1686, 1724, 1766]
 ```
 
 ## Neueste Scheinfirmen (letzte 30 Tage)
@@ -29,7 +29,9 @@ xychart-beta
 | APower Holding GmbH in Liquidation | ATU75379779 | 1070 Wien, Halbgasse 18 |
 | Amerkhan CHAGAEV | ATU81791456 | 9500 Villach, Peraustraße 46/1/2 |
 | CHAGAEV Zelimkhan | ATU83094036 | 9500 Villach, Peraustraße 46/1/2 |
+| DARVASINE REZES Helen | ATU82765526 | 1150 Wien, Märzstraße 98 |
 | DataDrive GmbH | ATU82630137 | 5020 Salzburg, Gaswerkgasse 6A/4 |
+| DonTon GmbH in Liquidation | ATU78596967 | 1020 Wien, Dr.-Natterer-Gasse 4A |
 | EH Limousinenservice KG | ATU74849827 | 1160 Wien, Thalhaimergasse 47 |
 | GARIPALLI Rajaram | ATU73178848 | 1120 Wien, Tichtelgasse 21 |
 | GOBI Transport GmbH |  | 4040 Linz, Freistädter Straße 309a |
@@ -54,8 +56,10 @@ xychart-beta
 | SINGH Ranbir |  | 1110 Wien, Wildpretstraße 6/15 |
 | SINGH Sahejdeep | ATU79760723 | 1120 Wien, Wolfganggasse 31 |
 | SINGH Sukhwinder |  | 1050 Wien, Spengergasse 22 |
+| SZKLAR Rafael |  | 1190 Wien, Heiligenstädter Straße 34 |
 | SZTOJKANE Nagy Felicia | ATU83223414 | 1100 Wien, Leebgasse 45 |
 | SanLorenzo Development GmbH | ATU78896759 | 1030 Wien, Simmeringer Hauptstraße 24/417 |
+| Stato GmbH | ATU79823826 | 1050 Wien, Bräuhausgasse 67 |
 | TM PHONE TRADE GmbH | ATU79782969 | 1100 Wien, Knöllgasse 66 |
 | TOM Personal GmbH | ATU76403517 | 1160 Wien, Redtenbachergasse 54 |
 | Technopack - Forschungsgesellschaft für Verpackungstechnologie | ATU78853705 | 1050 Wien, Schönbrunner Straße 133 |
